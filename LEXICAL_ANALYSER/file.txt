@@ -1,0 +1,5 @@
+int main()
+{
+    char str[50];
+    printf("%s",str);
+}
